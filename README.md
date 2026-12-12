@@ -94,24 +94,6 @@ bash build.sh release
 
 - **相关独立项目**：[Muse 模块 (`ai-passport-muse`)](https://github.com/manchunx7-bit/ai-passport-muse) · [AI 随身语音 (`folo-ai-passport-voice`)](https://github.com/manchunx7-bit/folo-ai-passport-voice)
 
-## 支持项目
-
-如果 Passport OS 对你有帮助，欢迎点亮右上角 **Star** ⭐，也欢迎请作者喝杯咖啡，支持项目持续维护与更新：
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center">
-      <img src="docs/assets/sponsor-wechat.png" width="220" alt="微信支持" /><br />
-      <strong>微信支持</strong>
-    </td>
-    <td align="center">
-      <img src="docs/assets/sponsor-alipay.jpg" width="220" alt="支付宝支持" /><br />
-      <strong>支付宝支持</strong>
-    </td>
-  </tr>
-</table>
-</div>
 
 ## 开源许可与致谢
 
